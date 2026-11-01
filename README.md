@@ -97,6 +97,9 @@ For issues and questions:
 
 ## Changelog
 
+### v0.2.1
+ - Pin pingouin to >=0.6.1,<0.7 so Colab does not upgrade pandas or NumPy
+
 ### v0.2.0
  - Adding development environment detection
 
