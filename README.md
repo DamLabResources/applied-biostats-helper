@@ -72,12 +72,12 @@ The primary function that handles all setup tasks:
 ```python
 from applied_biostats import setup_environment
 
-# Basic usage
+# Basic usage. The current default branch is 26fall.
 grader = setup_environment('Module02_walkthrough')
 
-# With custom branch
+# With an explicit term branch
 grader = setup_environment('Module02_walkthrough',
-                          branch='dev')
+                          branch='27winter')
 
 ```
 
@@ -96,6 +96,9 @@ For issues and questions:
 - Contact the course instructors
 
 ## Changelog
+
+### v0.2.2
+ - Default `setup_environment()` test downloads to the `26fall` branch so Drive copies of last-term notebooks keep the fall tests. Pass `branch=` to pin a different term.
 
 ### v0.2.1
  - Pin pingouin to >=0.6.1,<0.7 so Colab does not upgrade pandas or NumPy

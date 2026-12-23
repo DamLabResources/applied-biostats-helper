@@ -60,14 +60,14 @@ def ensure_dependencies():
             ], check=True)
 
 
-def download_tests(module_name, repo_url, branch='main'):
+def download_tests(module_name, repo_url, branch='26fall'):
     """
     Download and extract test files from GitHub repository.
     
     Args:
         module_name (str): Name of the module (e.g., 'Module02')
         repo_url (str): GitHub repository URL
-        branch (str): Git branch to download from (default: 'main')
+        branch (str): Git branch to download from (default: '26fall')
     
     """
     
@@ -139,7 +139,7 @@ def init_grader(assignment_type, colab=None):
     return grader
 
 
-def setup_environment(assignment_name, github_repo_url=None, branch='main'):
+def setup_environment(assignment_name, github_repo_url=None, branch='26fall'):
     """
     One-line setup for Applied Biostats course environments.
     
@@ -152,15 +152,15 @@ def setup_environment(assignment_name, github_repo_url=None, branch='main'):
     Args:
         assignment_name (str): Name of the assignment (e.g., 'Module02_walkthrough')
         github_repo_url (str): GitHub repository URL
-        branch (str): Git branch to download from (default: 'main')
+        branch (str): Git branch to download from (default: '26fall')
         tests_dir (str): Directory name containing tests in repo (default: 'tests')
     
     Returns:
         otter.Notebook: Configured grader instance ready for use
     
     Example:
-        >>> grader = setup_environment('Module02_walkthrough', 
-        ...                           'https://github.com/your-org/applied_biostats')
+        >>> grader = setup_environment('Module02_walkthrough',
+        ...                           branch='26fall')
     """
     if is_development():
         print("Running in development mode")
